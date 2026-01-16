@@ -547,4 +547,7 @@ Proprietary - Xavia Inc.
 
 ## Support
 
-For issues and support, contact: support@xavia.com
+For issues and support, contact: contact@xaviasolutions.com
+
+## Developed by
+www.xaviasolutions.com
